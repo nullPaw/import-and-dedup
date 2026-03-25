@@ -1,0 +1,127 @@
+# Column aliases for Excel import
+# Maps alternative column names to canonical names used in mapping files
+# All comparisons are case-insensitive
+
+# Ausgabe / Issue
+"ausgabe": "Ausgabe"
+"issue": "Ausgabe"
+
+# Autoren / Author
+"author": "Autoren"
+"authors": "Autoren"
+"autor": "Autoren"
+"autoren": "Autoren"
+
+# Band / Volume
+"band": "Band"
+"vol": "Band"
+"volume": "Band"
+
+# Bemerkungen / Notes
+"bemerkungen": "Bemerkungen"
+"note": "Bemerkungen"
+"notes": "Bemerkungen"
+
+# DOI
+"doi": "DOI"
+
+# Erscheinungsjahr / Year
+"anno": "Erscheinungsjahr"
+"erscheinungsjahr": "Erscheinungsjahr"
+"jahr": "Erscheinungsjahr"
+"year": "Erscheinungsjahr"
+
+# Herausgeber / Editor
+"curatore": "Herausgeber"
+"editor": "Herausgeber"
+"editors": "Herausgeber"
+"herausgeber": "Herausgeber"
+"hrsg": "Herausgeber"
+
+# ISBN
+"isbn": "ISBN"
+
+# Korreferent / Co-Supervisor
+"co-supervisor": "Korreferent(in)"
+"co_supervisor": "Korreferent(in)"
+"korreferent": "Korreferent(in)"
+
+# Lizenz / License
+"licenza": "Lizenz"
+"license": "Lizenz"
+"lizenz": "Lizenz"
+
+# Ort / Place
+"city": "Ort"
+"erscheinungsort": "Ort"
+"ort": "Ort"
+"place": "Ort"
+
+# Publikationstyp / Publication Type
+"publikationstyp": "Publikationstyp"
+"pubtype": "Publikationstyp"
+
+# Referent / Supervisor
+"advisor": "Referent(in)"
+"betreuerin": "Referent(in)"
+"referent": "Referent(in)"
+"relatore": "Referent(in)"
+"supervisor": "Referent(in)"
+
+# Reihe / Series
+"reihe": "Reihe ID"
+"reihe id": "Reihe ID"
+"serie": "Reihe ID"
+"serie id": "Reihe ID"
+"series": "Reihe ID"
+"series id": "Reihe ID"
+
+# Schlagwörter / Keywords
+"keyword": "Schlagwörter"
+"keywords": "Schlagwörter"
+"parole chiave": "Schlagwörter"
+"schlagwort": "Schlagwörter"
+"schlagworte": "Schlagwörter"
+"schlagwörter": "Schlagwörter"
+
+# Seiten / Pages
+"pagine": "Seitenzahl"
+"pages": "Seitenzahl"
+"seiten": "Seitenzahl"
+"seitenzahl": "Seitenzahl"
+
+# Sprache / Language
+"language": "Sprache"
+"lingua": "Sprache"
+"sprache": "Sprache"
+
+# Titel / Title
+"titel": "Titel"
+"titolo": "Titel"
+"title": "Titel"
+
+# URL
+"link": "URL"
+"url": "URL"
+
+# Untertitel / Subtitle
+"subtitle": "Untertitel"
+"subtitolo": "Untertitel"
+"untertitel": "Untertitel"
+
+# Verlag / Publisher
+"editor": "Verlag"
+"publisher": "Verlag"
+"verlag": "Verlag"
+
+# Zusammenfassung / Abstract
+"abstract": "Zusammenfassung"
+"riassunto": "Zusammenfassung"
+"summary": "Zusammenfassung"
+"zusammenfassung": "Zusammenfassung"
+
+# Zeitschrift / Journal
+"journal": "Zeitschrift"
+"zeitschrift": "Zeitschrift"
+
+

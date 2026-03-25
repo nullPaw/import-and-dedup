@@ -1,0 +1,93 @@
+# mods.type
+# Artikel/Aufsatz: article
+artikel: article
+zeitschriftenartikel: article
+journalArticle: article
+zeitungsartikel: article
+
+# Bericht: report
+bericht: report
+
+# Buchkapitel: chapter
+buchkapitel: chapter
+kapitel: chapter
+bookSection: chapter
+
+# Diplomarbeit: diploma_thesis
+diplomarbeit: diploma_thesis
+diplomathesis: diploma_thesis
+
+# Dissertation/habilitation: dissertation
+dissertation: dissertation
+habilitation: dissertation
+
+# Forschungsdaten: research_data
+forschungsdaten: research_data
+
+# Lehrmittel: teaching_material
+lehrmittel: teaching_material
+
+# Mat. bildungsforschung: research_material
+materialienzurbildungsforschung: research_material
+materialien: research_material
+
+# Monografie: book
+monografie: book
+buch: book
+
+# Praxismaterialien: practice_material
+praxismaterialien: practice_material
+
+# Poster: poster
+poster: poster
+
+# Referat: speech
+referat: speech
+präsentation: speech
+vortrag: speech
+
+# Reihe: series
+reihe: series
+
+# Rezension: other
+rezension: other
+
+# Sammelwerk: collection
+sammelwerk: collection
+beitragsband: collection
+sammelband: collection
+
+# Sonstiges: other
+sonstiges: other
+document: other
+
+# Tagungsband: proceedings
+tagungsband: proceedings
+
+# Zeitschrift: journal
+zeitschrift: journal
+
+# Zeitung: newspaper
+zeitung: newspaper
+
+# Bachelorarbeit: bachelor_thesis
+bachelorarbeit: bachelor_thesis
+bachelorthesis: bachelor_thesis
+bachelor: bachelor_thesis
+
+# CAS certificate of advanced studies: other
+cas: other
+certificateofadvancedstudies: other
+
+# M.a. (master of arts): master_thesis
+masterofarts: master_thesis
+masterarbeit: master_thesis
+masterthesis: master_thesis
+
+# Mas master of advanced studies: other
+mas: other
+masterofadvancedstudies: other
+
+# Maturaarbeit: matura
+maturaarbeit: matura
+matura: matura

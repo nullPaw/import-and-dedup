@@ -1,0 +1,52 @@
+# core_fields.yaml
+# Definizioni comuni a tutti i tipi di pubblicazione
+
+fields:
+
+  # validi e obbligatori per tutti i tipi di pubblicazione
+  title: &commonTitle
+    column: "Titel"
+    field: "mods.title"
+    required: true
+
+  authors: &commonAuthors
+    column: "Autoren"
+    field: "mods.author"
+    required: true
+    delimiter: "; "
+
+  yearIssued: &commonYear
+    column: "Erscheinungsjahr"
+    field: "mods.yearIssued"
+    required: true
+    validator: "^[0-9]{4}$"
+
+  # Tipo di pubblicazione - opzionale nel controllo duplicati
+  publicationType: &commonPublicationType # mapping diretto per il tipo di pubblicazione
+    column: "Publikationstyp"
+    field: "mods.type"
+    required: false
+
+  license: &commonLicense
+    column: "Lizenz"
+    # scrive un elemento <mods:classification authority="mir_licenses">VALUE</mods:classification>
+    field: "mods.classification"
+    attributes:
+      authority: "mir_licenses"
+    default: "rights_reserved"
+
+  # possono essere presenti ovunque senza distinzioni particolari
+  subtitle: &commonSubtitle
+    column: "Untertitel"
+    field: "mods.title.subtitle"
+    required: false
+
+  dateIssued: &commonDate
+    column: "Erscheinungsjahr"
+    field: "mods.dateIssued"
+    # aggiungere info con campo colonna "Veröffentlichungsdatum"
+    # should be in ISO-8601 (e.g. 2024) or YYYY-MM-DD
+    validator: "^[0-9]{4}$"
+
+
+  

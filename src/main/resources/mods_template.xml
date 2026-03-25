@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mycoreobject xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" ID="${template.object.id}" xsi:noNamespaceSchemaLocation="datamodel-mods.xsd">
+  <structure />
+  <metadata>
+    <def.modsContainer class="MCRMetaXML" heritable="false" notinherit="true">
+      <modsContainer inherited="0">
+        <mods:mods xmlns:mods="http://www.loc.gov/mods/v3">
+          <mods:genre type="intern" authorityURI="${template.genre.authorityUri}" valueURI="${template.genre.valueUri}" />
+          <mods:titleInfo xml:lang="de" xlink:type="simple">
+            <mods:title>${mods.title}</mods:title>
+            <mods:subTitle>${title_subtitle}</mods:subTitle>
+          </mods:titleInfo>
+${mods.author.names}
+          <mods:originInfo eventType="publication">
+            <mods:dateIssued encoding="w3cdtf">${dateIssued}</mods:dateIssued>
+          </mods:originInfo>
+        </mods:mods>
+      </modsContainer>
+    </def.modsContainer>
+  </metadata>
+  <service>
+    <servstates class="MCRMetaClassification">
+      <servstate inherited="0" classid="state" categid="submitted"/>
+    </servstates>
+  </service>
+</mycoreobject>

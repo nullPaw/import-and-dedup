@@ -1,0 +1,29 @@
+# Normalizza automaticamente gli end-of-line per i file di testo
+* text=auto
+
+# Script Maven wrapper
+/mvnw text eol=lf
+*.cmd text eol=crlf
+
+# File sorgente Java e configurazioni (sempre con LF)
+*.java text eol=lf
+*.xml text eol=lf
+*.yaml text eol=lf
+*.yml text eol=lf
+*.properties text eol=lf
+*.md text eol=lf
+*.txt text eol=lf
+*.gitignore text eol=lf
+*.gitattributes text eol=lf
+
+# Script shell
+*.sh text eol=lf
+*.bat text eol=crlf
+
+# File binari (non devono mai essere modificati da Git)
+*.jar binary
+*.zip binary
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.xlsx binary

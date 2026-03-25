@@ -1,0 +1,48 @@
+# Ignora target di Maven, tranne casi specifici
+target/
+!**/src/main/**/target/
+!**/src/test/**/target/
+
+# Non ignorare Maven Wrapper
+!.mvn/
+!.mvn/wrapper/
+!.mvn/wrapper/maven-wrapper.jar
+!.mvn/wrapper/maven-wrapper.properties
+mvnw
+mvnw.cmd
+
+### STS ###
+.apt_generated
+.classpath
+.factorypath
+.project
+.settings
+.springBeans
+.sts4-cache
+
+### IntelliJ IDEA ###
+.idea
+*.iws
+*.iml
+*.ipr
+
+### NetBeans ###
+/nbproject/private/
+/nbbuild/
+/dist/
+/nbdist/
+/.nb-gradle/
+build/
+!**/src/main/**/build/
+!**/src/test/**/build/
+
+### VS Code ###
+.vscode/
+
+# Docs e report generati
+docs/
+reports/
+
+# Local machine overrides (not for VCS)
+application-local.properties
+config/application-local.properties

@@ -1,0 +1,17 @@
+# speech.yaml
+# Mapping for importing Speech records
+
+
+# Enforce that every imported record is tagged as speech
+type:
+  field: "mods.type"
+  value: "speech"
+
+fields:
+  # Map the Publikationstyp column to mods.genre with value normalization
+  genre:
+    column: "Publikationstyp"
+    field: "mods.genre"
+    required: false
+    # Default value if column is empty or missing
+    default: "speech"

@@ -1,0 +1,41 @@
+# bachelor_thesis.yaml
+# Mapping for importing Bachelor Thesis records
+
+fields:
+  # campi aggiuntivi specifici
+  abstract:
+    column: "Zusammenfassung"
+    field: "mods.abstract"
+    required: false
+
+  supervisors:
+    column: "Referent(in)"
+    field: "mods.nameByRole.personal.ths"
+    required: false
+
+  directors:
+    column: "Korreferent(in)"
+    field: "mods.nameByRole.personal.dgs"
+    required: false
+
+  seriesId:
+    column: "Reihe ID"
+    field: "mods.relatedItem.series"
+    validator: "^phtg_mods_0000\\d{4}$"
+    required: false
+
+  genre:
+    column: "Publikationstyp"
+    field: "mods.genre"
+    # visto il tipo di pubblicazione è default
+    default: "bachelor_thesis"
+    
+  # Enforce that every imported record is tagged as bachelor_thesis
+  type:
+    column: "Publikationstyp"
+    field: "mods.type"
+    # visto il tipo di pubblicazione è default
+    default: "bachelor_thesis"
+    
+
+

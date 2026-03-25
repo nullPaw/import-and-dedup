@@ -1,0 +1,26 @@
+# bachelor_thesis.yaml
+# Mapping for importing article records
+
+
+fields:
+  # campi aggiuntivi specifici
+  abstract:
+    column: "Zusammenfassung"
+    field: "mods.abstract"
+    required: false
+
+  genre:
+    column: "Publikationstyp"
+    field: "mods.genre"
+    # visto il tipo di pubblicazione è default
+    default: "article"
+    
+  # Enforce that every imported record is tagged as article
+  type:
+    column: "Publikationstyp"
+    field: "mods.type"
+    # visto il tipo di pubblicazione è default
+    default: "article"
+    
+
+

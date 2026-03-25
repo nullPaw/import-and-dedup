@@ -1,0 +1,45 @@
+# Optional labels shown in CLI for publication types.
+# Keys must match mapping file names (without .yaml).
+# The 'order' list defines the display sequence in the CLI.
+
+order:
+  - bachelor_thesis
+  - chapter
+  - report
+  - diploma_thesis
+  - dissertation
+  - research_data
+  - master_thesis
+  - research_material
+  - book
+  - poster
+  - practice_material
+  - speech
+  - series
+  - collection
+  - other
+  - proceedings
+  - journal
+  - newspaper
+  - article
+
+labels:
+  article: Zeitschriftenartikel
+  bachelor_thesis: Bachelorarbeit
+  book: Monografie
+  chapter: Buchkapitel
+  collection: Sammelwerk
+  diploma_thesis: Diplomarbeit
+  dissertation: Dissertation
+  journal: Zeitschrift
+  master_thesis: Masterarbeit
+  newspaper: Zeitung
+  other: Sonstiges
+  poster: Poster
+  practice_material: Praxismaterialien
+  proceedings: Tagungsband
+  report: Bericht
+  research_data: Forschungsdaten
+  research_material: Mat. bildungsforschung
+  series: Reihe
+  speech: Referat
